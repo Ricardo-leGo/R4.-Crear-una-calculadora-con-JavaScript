@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora con Soporte de Teclado</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+
+</head>
+<body>
+
+<canvas id="matrix-canvas"></canvas>
+    <div class="main-container">
+        <div class="calc-section">
+            <h1>Calculadora básica</h1>
+            <p><small> Ricardo Leyva González </small></p>
+            <div id="display-container">
+                <div id="expression"></div>
+                <div id="result">0</div>
+            </div>
+            <div class="buttons-grid" id="grid-contenedor"></div>
+        </div>
+
+        <div class="history-section">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                <h2>Historial</h2>
+                <button id="clear-history-btn" onclick="clearHistory()">Borrar todo</button>
+            </div>
+            <ul id="history-list">
+                <li class="empty-history" id="empty-msg"> Histotial vacío</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="matrix.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
